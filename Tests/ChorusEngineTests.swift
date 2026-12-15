@@ -13,7 +13,7 @@ final class ChorusEngineTests: XCTestCase {
         let chapters = ChorusGame.standardChapters
         XCTAssertEqual(chapters.count, ChorusRules.chapters)
         XCTAssertEqual(chapters.first?.length, 4)
-        XCTAssertEqual(chapters.last?.length, 8)
+        XCTAssertEqual(chapters.last?.length, 10)
         for (a, b) in zip(chapters, chapters.dropFirst()) {
             XCTAssertLessThanOrEqual(a.length, b.length)
         }

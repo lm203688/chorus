@@ -103,7 +103,7 @@ final class ChorusGame: ObservableObject {
 
     func judge() {
         let expected = chapter.motif
-        if let mismatch = zip(expected, input).firstIndex(where: { $0 != $1 }) {
+        if let mismatch = Array(zip(expected, input)).firstIndex(where: { $0 != $1 }) {
             wrongIndex = mismatch
             breaths = max(0, breaths - 1)
             input = []
